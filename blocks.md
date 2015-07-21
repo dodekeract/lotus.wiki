@@ -1,0 +1,1 @@
+[stone](https://imgur.com/a/6sxeT)
